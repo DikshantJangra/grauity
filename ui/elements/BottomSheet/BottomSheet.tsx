@@ -29,6 +29,8 @@ const BottomSheet = forwardRef<HTMLDivElement, BottomSheetProps>(
             className,
             shouldDisableScroll = true,
             shouldFocusOnFirstElement = true,
+            shouldTrapFocus = true,
+            shouldReturnFocus = true,
         } = props;
 
         const [startY, setStartY] = useState<number | null>(null);
@@ -91,6 +93,8 @@ const BottomSheet = forwardRef<HTMLDivElement, BottomSheetProps>(
                                 shouldFocusOnFirstElement
                             }
                             shouldDisableScroll={isOpen && shouldDisableScroll}
+                            shouldTrapFocus={shouldTrapFocus}
+                            shouldReturnFocus={shouldReturnFocus}
                             shouldTintOverlay
                             onOverlayClick={() => {
                                 if (closeOnBackdropClick) {

@@ -26,11 +26,11 @@ import {
     ModalBannerProps,
     ModalBodyProps,
     ModalContainerProps,
+    ModalDescriptionProps,
     ModalDividerProps,
     ModalMainProps,
     ModalProps,
     ModalTitleProps,
-    ModalDescriptionProps,
 } from './types';
 import { getModalAnimationProps, getShouldRender } from './utils';
 
@@ -157,6 +157,8 @@ const Modal = forwardRef<HTMLDivElement, ModalProps>((props, ref) => {
         clickEvent = null,
         children = null,
         shouldFocusOnFirstElement = true,
+        shouldTrapFocus = true,
+        shouldReturnFocus = true,
         shouldDisableScroll = true,
         overflow = 'visible',
         className,
@@ -222,6 +224,8 @@ const Modal = forwardRef<HTMLDivElement, ModalProps>((props, ref) => {
                         className={className}
                         animationDuration={0.3}
                         shouldFocusOnFirstElement={shouldFocusOnFirstElement}
+                        shouldTrapFocus={shouldTrapFocus}
+                        shouldReturnFocus={shouldReturnFocus}
                     >
                         <StyledModal
                             onClick={(e: React.MouseEvent<HTMLDivElement>) =>

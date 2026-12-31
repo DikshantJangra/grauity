@@ -19,6 +19,8 @@ const Drawer = forwardRef<HTMLDivElement, DrawerProps>((props, ref) => {
         className,
         shouldDisableScroll = true,
         shouldFocusOnFirstElement = true,
+        shouldTrapFocus = true,
+        shouldReturnFocus = true,
         styles,
     } = props;
 
@@ -45,6 +47,8 @@ const Drawer = forwardRef<HTMLDivElement, DrawerProps>((props, ref) => {
                     <Overlay
                         shouldFocusOnFirstElement={shouldFocusOnFirstElement}
                         shouldDisableScroll={isOpen && shouldDisableScroll}
+                        shouldTrapFocus={shouldTrapFocus}
+                        shouldReturnFocus={shouldReturnFocus}
                         shouldTintOverlay
                         onOverlayClick={() => {
                             if (closeOnBackdropClick) {

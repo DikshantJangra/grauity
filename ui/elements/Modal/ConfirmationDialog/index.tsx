@@ -38,6 +38,8 @@ const ConfirmationDialog = (props: ConfirmationDialogProps) => {
         minWidth = null,
         maxHeight = '95vh',
         maxWidth = '95vw',
+        shouldTrapFocus = true,
+        shouldReturnFocus = true,
     } = props;
 
     const modalRef = React.useRef(null);
@@ -81,6 +83,8 @@ const ConfirmationDialog = (props: ConfirmationDialogProps) => {
                     shouldTintOverlay
                     shouldBlurOverlay={blurBackground}
                     shouldCenterContent
+                    shouldTrapFocus={shouldTrapFocus}
+                    shouldReturnFocus={shouldReturnFocus}
                     data-testid="testid-modalwrapper"
                 >
                     <Modal.Modal
@@ -109,7 +113,7 @@ const ConfirmationDialog = (props: ConfirmationDialogProps) => {
                                         variant="tertiary"
                                         color="neutral"
                                         icon="close"
-                                        size='small'
+                                        size="small"
                                         ariaLabel="Close"
                                         buttonProps={{ autoFocus: true }}
                                     />

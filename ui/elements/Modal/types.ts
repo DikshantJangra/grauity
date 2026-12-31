@@ -1,7 +1,7 @@
 import { HTMLMotionProps } from 'framer-motion';
 import React from 'react';
 
-import { StyledDivProps } from '../../../common/types';
+import { FocusTrapProps, StyledDivProps } from '../../../common/types';
 import { ButtonColors, ButtonVariants } from '../Button/types';
 
 type ModalContentType = React.ReactNode;
@@ -58,7 +58,7 @@ interface ModalStep {
     buttonColor?: ButtonColors | null;
 }
 
-export interface ModalProps {
+export interface ModalProps extends FocusTrapProps {
     /**
      * Determines if the modal is open.
      * Available choices: `true`, `false`. Default is `false`
@@ -475,7 +475,7 @@ export interface ModalPaginationItemProps {
     onClick: () => void;
 }
 
-export interface ConfirmationDialogProps {
+export interface ConfirmationDialogProps extends FocusTrapProps {
     /**
      * Determines if the modal is open
      * */

@@ -79,3 +79,17 @@ export interface StyledTextAreaProps
     extends React.TextareaHTMLAttributes<HTMLTextAreaElement> {
     ref?: React.Ref<HTMLTextAreaElement>;
 }
+
+export interface FocusTrapProps {
+    /**
+     * Keeps Tab and Shift+Tab focus inside the component while it is open.
+     * @default true (false for Overlay)
+     */
+    shouldTrapFocus?: boolean;
+
+    /**
+     * Returns focus to the previously focused element once the component closes.
+     * @default true (false for Overlay)
+     */
+    shouldReturnFocus?: boolean;
+}

@@ -1,13 +1,13 @@
 import React from 'react';
 
-import { StyledDivProps } from '../../../common/types';
+import { FocusTrapProps, StyledDivProps } from '../../../common/types';
 
 export enum DrawerPosition {
     LEFT = 'left',
     RIGHT = 'right',
 }
 
-export interface DrawerProps {
+export interface DrawerProps extends FocusTrapProps {
     /**
      * The content to be displayed inside the Drawer.
      */

@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { StyledDivProps } from '../../../common/types';
+import { FocusTrapProps, StyledDivProps } from '../../../common/types';
 
-export interface OverlayProps {
+export interface OverlayProps extends FocusTrapProps {
     /**
      * Content to be displayed inside the Overlay.
      */

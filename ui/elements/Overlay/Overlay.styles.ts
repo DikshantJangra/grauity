@@ -55,4 +55,8 @@ export const StyledOverlayContent = styled.div<StyledOverlayContentProps>`
 export const StyledOverlayContentChildren = styled.div`
     width: fit-content;
     height: fit-content;
+
+    &:focus {
+        outline: none;
+    }
 `;

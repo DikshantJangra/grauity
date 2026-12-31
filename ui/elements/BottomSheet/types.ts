@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { StyledDivProps } from '../../../common/types';
+import { FocusTrapProps, StyledDivProps } from '../../../common/types';
 
-export interface BottomSheetProps {
+export interface BottomSheetProps extends FocusTrapProps {
     /**
      * The content to be displayed inside the BottomSheet.
      */
